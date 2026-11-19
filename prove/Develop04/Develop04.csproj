@@ -8,11 +8,8 @@
     <Nullable>disable</Nullable>
   </PropertyGroup>
 
-<<<<<<< HEAD
   <ItemGroup>
     <PackageReference Include="System.Windows.Extensions" Version="11.0.0" />
   </ItemGroup>
 
-=======
->>>>>>> origin/main
 </Project>

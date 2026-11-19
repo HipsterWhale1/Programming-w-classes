@@ -2,7 +2,6 @@ using System;
 
 class Program
 {
-<<<<<<< HEAD
     // #######################################
     // #### Creative Additions ###############
     // #######################################
@@ -66,10 +65,5 @@ class Program
             Console.Write(new string(' ', Console.WindowWidth));
             Console.SetCursorPosition(0, Console.CursorTop);
         }
-=======
-    static void Main(string[] args)
-    {
-        Console.WriteLine("Hello Develop04 World!");
->>>>>>> origin/main
     }
 }
