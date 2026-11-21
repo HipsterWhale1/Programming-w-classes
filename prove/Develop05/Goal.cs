@@ -8,27 +8,27 @@ class Goal
     private int _points;
     private string _filename;
 
-    public Goal(string title, string description, int points, string filename)
+    public Goal()
     {
-        _title = title;
-        _description = description;
-        _points = points;
-        _filename = filename
+        Console.WriteLine("What is the name of your goal?");
+        _title = Console.ReadLine();
+        Console.WriteLine("What is a short description of it?");
+        _description = Console.ReadLine();
+        Console.WriteLine("What is the amount of points associated with this goal?");
+        _points = Program.Input2Int();
     }
-    public void RecordEvent()
+    public virtual string GetDetailsString()
     {
-        
-    }
-    public void IsComplete()
-    {
-        
-    }
-    public void GetDetailsString()
-    {
-        
+            string complete = "  ";
+            if (IsComplete())
+            {
+                complete = "X";
+            }
+            return $"[{complete}] {_title} ({_description})";
     }
     public void Save(string outputStream)
     {
+        Console.WriteLine("What is the filename for your goal file?");
         using (StreamWriter outputFile = new StreamWriter(_filename))
         {
             outputFile.WriteLine(outputStream);
@@ -47,5 +47,12 @@ class Goal
             _filename = parts[3];
         }
     }
-
+    public void RecordEvent()
+    {
+        
+    }
+    public virtual bool IsComplete()
+    {
+            return false;
+    }
 }
