@@ -29,6 +29,7 @@ class Goal
     public void Save(string outputStream)
     {
         Console.WriteLine("What is the filename for your goal file?");
+        
         using (StreamWriter outputFile = new StreamWriter(_filename))
         {
             outputFile.WriteLine(outputStream);

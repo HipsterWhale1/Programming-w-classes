@@ -13,7 +13,6 @@ class Program
     {
         Menu();
     }
-
     static public void Menu()
     {
         Console.WriteLine("Welcome to the eternal goals program!");
@@ -54,7 +53,7 @@ class Program
             else if (action == 5)
             {
                 Console.Write("record event");
-                Console.Write(" was selected");
+                Console.Write(" was selected");2
             }
             else if (action == 6)
             {
