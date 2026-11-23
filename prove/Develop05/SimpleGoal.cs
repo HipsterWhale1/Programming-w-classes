@@ -1,12 +1,23 @@
 class SimpleGoal : Goal
 {
     bool _completed = false;
-    public SimpleGoal() : base()
+    public SimpleGoal(string title, string description, int points, bool completed = false) : base(title, description, points)
     {
-        //question 1. for gemini: i dont need to override base here, becauise it should alr call the overriden IsComplete() from SimpleGoal?
+        _completed = completed;
+    }
+    public override string GetSaveString()
+    {
+        string detailsString = base.GetSaveString();
+        detailsString += "~" + _completed;
+        return detailsString;
     }
     public override bool IsComplete()
     {
         return _completed;
+    }
+    public override int Event()
+    {
+        _completed = true;
+        return base.Event();
     }
 }

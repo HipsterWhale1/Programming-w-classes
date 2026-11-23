@@ -1,0 +1,5 @@
+40~2
+SimpleGoal~go shopping~buy groceries, new shoes, and flowers~30~False
+EternalGoal~read scriptures daily~read the book of mormon and also another spiritual book/talk each day~5~0
+ChecklistGoal~eat more vegetables!~eat at least 5 vegetables this week~10~5~50~0
+ChecklistGoal~make 3 goals~make one goal of each type~10~3~50~0

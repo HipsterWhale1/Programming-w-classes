@@ -3,17 +3,17 @@ class ChecklistGoal : Goal
     int _bonus;
     int _numGoal;
     int _numCompleted;
-    public ChecklistGoal() : base()
+    public ChecklistGoal(string title, string description, int points, int bonus, int numGoal, int numCompleted = 0) : base(title, description, points)
     {
-        Console.WriteLine("How many times does this goal need to be accomplished for a bonus?");
-        _numGoal = Program.Input2Int();
-        Console.WriteLine("What is the bonus for accomplishing it that many times?");
-        _bonus = Program.Input2Int();
+       _bonus = bonus;
+       _numGoal = numGoal;
+       _numCompleted = numCompleted;
     }
     public override string GetDetailsString()
     {
         string baseDescription = base.GetDetailsString();
-        return $"{baseDescription} -- currently completed: {_numCompleted}/{_numGoal}";
+        string detailsString = $"{baseDescription} -- currently completed: {_numCompleted}/{_numGoal}";
+        return detailsString;
     }
     public override bool IsComplete()
     {
@@ -21,6 +21,23 @@ class ChecklistGoal : Goal
         {
             return true;
         }
-        else return false;
+        return false;
+    }
+    public override int Event()
+    {
+        int points = base.Event();
+        _numCompleted += 1;
+        if (_numCompleted >= _numGoal)
+        {
+            Console.WriteLine($"Congratulations!!! You have also completed the checklist! You earned {_bonus} bonus points!");
+            points+= _bonus;
+        }
+        return points;
+    }
+    public override string GetSaveString()
+    {
+        string detailsString = base.GetSaveString();
+        detailsString += $"~{_bonus}~{_numGoal}~{_numCompleted}";
+        return detailsString;
     }
 }

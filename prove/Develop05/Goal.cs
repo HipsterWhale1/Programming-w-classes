@@ -1,59 +1,44 @@
 using System.IO;
-using System.IO.Enumeration;
 
 class Goal
 {
     private string _title;
     private string _description;
     private int _points;
-    private string _filename;
 
-    public Goal()
+    public Goal(string title, string description, int points)
     {
-        Console.WriteLine("What is the name of your goal?");
-        _title = Console.ReadLine();
-        Console.WriteLine("What is a short description of it?");
-        _description = Console.ReadLine();
-        Console.WriteLine("What is the amount of points associated with this goal?");
-        _points = Program.Input2Int();
+        _title = title;
+        _description = description;
+        _points = points;
     }
     public virtual string GetDetailsString()
     {
-            string complete = "  ";
-            if (IsComplete())
-            {
-                complete = "X";
-            }
-            return $"[{complete}] {_title} ({_description})";
-    }
-    public void Save(string outputStream)
-    {
-        Console.WriteLine("What is the filename for your goal file?");
-        
-        using (StreamWriter outputFile = new StreamWriter(_filename))
+        string complete = "  ";
+        if (IsComplete())
         {
-            outputFile.WriteLine(outputStream);
+            complete = "X";
         }
+        string detailsString = $"[{complete}] {_title} ({_description})";
+        return detailsString;
     }
-    public void Load(string inputStream)
+    public virtual string GetSaveString()
     {
-        string[] lines = System.IO.File.ReadAllLines(_filename);
-        foreach (string line in lines)
-        {
-            string[] parts = line.Split("~");
-
-            _title = parts[0];
-            _description = parts[1];
-            _points = int.Parse(parts[2]);
-            _filename = parts[3];
-        }
+        string saveString = $"{GetType().Name}~{_title}~{_description}~{_points}";
+        return saveString;
     }
-    public void RecordEvent()
+    public void Save(StreamWriter outputFile)
     {
-        
+            string saveString = GetSaveString();
+            outputFile.WriteLine(saveString);
     }
     public virtual bool IsComplete()
     {
-            return false;
+        return false;
+    }
+    public virtual int Event()
+    {
+        Console.WriteLine($"Congratulations! You have earned {_points} points!");
+        return _points;
     }
 }
