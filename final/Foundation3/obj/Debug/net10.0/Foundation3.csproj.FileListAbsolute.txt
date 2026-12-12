@@ -1,0 +1,15 @@
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\bin\Debug\net10.0\Foundation3.exe
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\bin\Debug\net10.0\Foundation3.deps.json
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\bin\Debug\net10.0\Foundation3.runtimeconfig.json
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\bin\Debug\net10.0\Foundation3.dll
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\bin\Debug\net10.0\Foundation3.pdb
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\obj\Debug\net10.0\Foundation3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\obj\Debug\net10.0\Foundation3.AssemblyInfoInputs.cache
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\obj\Debug\net10.0\Foundation3.AssemblyInfo.cs
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\obj\Debug\net10.0\Foundation3.csproj.CoreCompileInputs.cache
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\obj\Debug\net10.0\Foundation3.sourcelink.json
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\obj\Debug\net10.0\Foundation3.dll
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\obj\Debug\net10.0\refint\Foundation3.dll
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\obj\Debug\net10.0\Foundation3.pdb
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\obj\Debug\net10.0\Foundation3.genruntimeconfig.cache
+C:\Users\Matthew\Documents\git\cse210\final\Foundation3\obj\Debug\net10.0\ref\Foundation3.dll
